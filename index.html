@@ -5,6 +5,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="description" content="Agropecuária Lebru em Águas de Lindóia - SP. Rações, medicamentos veterinários e acessórios do pet ao gado. Peça pelo WhatsApp e combine a entrega.">
 <title>Agro Lebru</title>
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Agro Lebru">
+<meta property="og:title" content="Agro Lebru — Agropecuária em Águas de Lindóia">
+<meta property="og:description" content="Rações, medicamentos veterinários e acessórios do pet ao gado. Peça pelo WhatsApp e combine a entrega.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 96 96'%3E%3Ccircle cx='48' cy='48' r='46' fill='%231F1810'/%3E%3Cpath d='M48 60c-4-14-20-16-26-10M48 60c4-14 20-16 26-10M48 60v14' stroke='%23C68A2E' stroke-width='6' stroke-linecap='round' fill='none'/%3E%3C/svg%3E">
 <style>
 @font-face{
   font-family:'Rye';
@@ -105,6 +111,7 @@ p{max-width:62ch;}
 .site-header{
   position:sticky;top:0;z-index:40;
   background:rgba(31,24,16,.94);
+  -webkit-backdrop-filter:blur(6px);
   backdrop-filter:blur(6px);
   border-bottom:1px solid var(--linha-escura);
 }
@@ -188,6 +195,7 @@ p{max-width:62ch;}
 
 /* ---------- sections ---------- */
 section{padding-block:4.5rem;}
+section[id]{scroll-margin-top:80px;}
 .section-head{max-width:44rem;margin-bottom:2.6rem;}
 .section-head .eyebrow{color:var(--ferrugem);margin-bottom:.8rem;}
 .section-head h2{font-size:clamp(1.9rem,2.6vw + 1rem,2.6rem);color:var(--tinta);}
@@ -243,10 +251,9 @@ section{padding-block:4.5rem;}
 @media (min-width:880px){.posts-row{grid-template-columns:repeat(4,1fr);}}
 .post{
   padding:2rem 1.6rem;border-bottom:1px solid var(--linha-escura);
-  border-right:1px solid var(--linha-escura);position:relative;
+  position:relative;
 }
-@media (min-width:880px){.post:nth-child(4){border-right:none;}}
-.post:last-child{border-right:none;}
+@media (min-width:880px){.post:not(:nth-child(4n)){border-right:1px solid var(--linha-escura);}}
 .post b{
   display:block;font-family:var(--font-display);color:var(--trigo);font-size:1.5rem;margin-bottom:.7rem;
 }
@@ -531,8 +538,8 @@ footer a:hover{color:var(--trigo);}
     </div>
   </section>
 
-  <div class="pasture-band" aria-hidden="true">
-    <svg viewBox="0 0 1200 220" preserveAspectRatio="xMidYMax slice" role="img">
+  <div class="pasture-band">
+    <svg viewBox="0 0 1200 220" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
       <rect width="1200" height="220" fill="var(--pasto-2)"/>
       <circle cx="1040" cy="46" r="30" fill="var(--trigo)" opacity=".85"/>
       <path d="M0 110C160 80 340 120 520 96 700 74 860 100 1040 84 1120 78 1160 88 1200 82L1200 220 0 220Z" fill="var(--pasto)"/>
@@ -617,6 +624,7 @@ footer a:hover{color:var(--trigo);}
       </a>
     </div>
   </section>
+</main>
 
   <footer>
     <div class="wrap">
@@ -653,7 +661,6 @@ footer a:hover{color:var(--trigo);}
       </div>
     </div>
   </footer>
-</main>
 
 <a class="float-wa" href="https://wa.me/551938242002?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Agro%20Lebru%20e%20quero%20saber%20mais%20sobre%20entrega." target="_blank" rel="noopener" aria-label="Chamar a Agro Lebru no WhatsApp">
   <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.7-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6.1-.1.3-.3.4-.5.1-.1.2-.3.3-.5.1-.2 0-.4 0-.5C10 9 9.4 7.6 9.1 7c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3.7.3 1.2.5 1.6.6.7.2 1.3.2 1.8.1.5-.1 1.7-.7 1.9-1.4.2-.6.2-1.2.2-1.3-.1-.1-.3-.2-.6-.3z"/><path d="M12 2C6.5 2 2 6.5 2 12c0 1.9.5 3.6 1.5 5.2L2 22l4.9-1.3C8.4 21.5 10.1 22 12 22c5.5 0 10-4.5 10-10S17.5 2 12 2zm0 18.2c-1.7 0-3.3-.5-4.6-1.3l-.3-.2-3.2.9.9-3.1-.2-.3C3.7 14.9 3.2 13.5 3.2 12c0-4.8 3.9-8.7 8.7-8.7 4.8 0 8.7 3.9 8.7 8.7s-3.8 8.9-8.6 8.9z"/></svg>
